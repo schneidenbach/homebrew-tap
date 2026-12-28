@@ -5,7 +5,7 @@ class Skyframe < Formula
   homepage "https://github.com/schneidenbach/skyframe"
   url "https://github.com/schneidenbach/skyframe/releases/download/v0.1.0/Skyframe-macos-arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "feeacf62b63337da9d3b8b39396d1629338e9bab398f3e075e3c3da8ea3057e8"
 
   depends_on macos: :sonoma
   depends_on arch: :arm64
