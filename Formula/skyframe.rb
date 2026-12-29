@@ -3,9 +3,9 @@ require_relative "../lib/custom_download_strategy"
 class Skyframe < Formula
   desc "Componentized macOS desktop AI agent with native Swift overlay and Blackwell/Metal VLM backends"
   homepage "https://github.com/schneidenbach/skyframe"
-  url "https://github.com/schneidenbach/skyframe/releases/download/v0.2.6/Skyframe-macos-arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-  version "0.2.6"
-  sha256 "fd1fb789950b123eeb8fead1aa5930d67408ca39e478512dc361b0e0ff6979eb"
+  url "https://github.com/schneidenbach/skyframe/releases/download/v0.2.7/Skyframe-macos-arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+  version "0.2.7"
+  sha256 "35b3ca65a16d0248603b4f5050c89154e6851e446eb8713d209841500029d28e"
 
   depends_on macos: :sonoma
   depends_on arch: :arm64
